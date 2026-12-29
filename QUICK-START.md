@@ -74,7 +74,12 @@ configuration as shown above.
 
 ### Run the tool
 
-The following command will download the latest DCR Tool from docker hub and run it.
+> **Warning:** `openbanking/conformance-dcr:v1.4.0` is available only for `linux/arm64`.
+> On `linux/amd64`, Docker may report `no matching manifest`. Check the supported platforms for your tag
+> on [Docker Hub](https://hub.docker.com/r/openbanking/conformance-dcr/tags) or contact the
+> [OBL Service Desk](https://directory.openbanking.org.uk/obieservicedesk/s/) for help.
+
+The following command downloads and runs the selected DCR Tool version.
 
 ```sh
 docker run --rm -it -v [CONFIG FILE]:/config.json openbanking/conformance-dcr:[TAG] -config-path=/config.json
